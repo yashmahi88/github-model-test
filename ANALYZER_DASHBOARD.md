@@ -1,19 +1,19 @@
 # 🔍 GitHub Models Workflow Analyzer Dashboard
 
-> Last updated: 2026-11-30
+> Last updated: 2026-12-07
 
 ## 📊 Analytics Overview
 
 | Metric | Value |
 |--------|-------|
-| Total Workflow Runs | 88 |
-| Total Analyses Performed | 44 |
-| Successful Analyses | 43 |
+| Total Workflow Runs | 86 |
+| Total Analyses Performed | 43 |
+| Successful Analyses | 42 |
 | Analysis Success Rate | 97.7% |
 | Predicted Failures | 0 |
 | Actual Workflow Failures | 0 |
 | Recent Failure Rate | 0.0% |
-| Last Analysis | 11/30/2026 |
+| Last Analysis | 12/7/2026 |
 
 ## 🎯 System Performance
 
